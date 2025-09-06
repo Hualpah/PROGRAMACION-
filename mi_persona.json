@@ -1,0 +1,19 @@
+{
+    "nombre": "H\u00e9ctor",
+    "apellido": "Hualpa",
+    "DNI": "32400822",
+    "elementos_vestir": [
+        {
+            "prenda": "campera",
+            "cantidad": 6
+        },
+        {
+            "prenda": "pantal\u00f3n",
+            "cantidad": 4
+        },
+        {
+            "prenda": "zapatos",
+            "cantidad": 4
+        }
+    ]
+}
